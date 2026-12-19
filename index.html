@@ -655,6 +655,10 @@
     .svc-wide__intro .svc-subtitle { margin-bottom: 14px; }
     .svc-wide__intro .svc-subtitle:last-child { margin-bottom: 0; }
     .svc-wide__grid { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(28px,4vw,56px); align-items: start; margin-bottom: 30px; }
+    .svc-wide__top { display: grid; grid-template-columns: 5fr 7fr; gap: clamp(28px,4vw,56px); align-items: stretch; margin-bottom: 30px; }
+    .svc-wide__photo { border-radius: 2px; overflow: hidden; min-height: 100%; }
+    .svc-wide__photo img { width: 100%; height: 100%; object-fit: cover; object-position: center top; display: block; }
+    .svc-wide__cols .svc-wide__intro { margin-bottom: 26px; }
     .svc-wide__opts { text-align: center; }
     .svc-wide__opts .svc-steps-label { margin-bottom: 10px; }
     .svc-wide__note { margin-bottom: 18px; }
@@ -679,7 +683,7 @@
     .svc-wide__outro .svc-step__text + .svc-step__text { margin-top: 8px; }
     .svc-wide__cta { max-width: 420px; margin: 0 auto; }
     @media (max-width: 960px) { .svc-options { grid-template-columns: 1fr; } }
-    @media (max-width: 820px) { .svc-wide__grid { grid-template-columns: 1fr; } }
+    @media (max-width: 820px) { .svc-wide__grid, .svc-wide__top { grid-template-columns: 1fr; } .svc-wide__photo img { height: auto; max-height: 460px; object-position: center top; } }
 
     /* ── UMÓW SIĘ ── */
     #umow-sie {
@@ -1467,9 +1471,14 @@
       </div>
       <!-- KARTA C: Przegląd szafy -->
       <article class="svc-wide reveal" id="przeglad-szafy" aria-label="Przegląd szafy">
-        <span class="svc-badge">Nowa usługa · U Ciebie w domu</span>
+        <div class="svc-wide__top">
+          <div class="svc-wide__photo">
+            <img src="przeglad-szafy.jpg" alt="Karolina Fabijańczyk przy wieszaku z ubraniami – przegląd szafy" width="1140" height="1400" loading="lazy">
+          </div>
+          <div class="svc-wide__main">
+            <span class="svc-badge">Nowa usługa · U Ciebie w domu</span>
         <h3>Przegląd szafy – odkryj swój styl na nowo</h3>
-        <div class="svc-wide__grid">
+            <div class="svc-wide__cols">
           <div class="svc-wide__intro">
           <p class="svc-subtitle">Twoja szafa jest pełna ubrań, a mimo to często nie masz się w co ubrać? Kupujesz kolejne rzeczy, ale trudno Ci stworzyć z nich spójne zestawy? A może chciałabyś uporządkować swoją garderobę i nauczyć się świadomie budować własny styl?</p>
           <p class="svc-subtitle">Przegląd szafy to usługa stworzona z myślą o osobach, które chcą lepiej poznać swoje potrzeby, wykorzystać potencjał posiadanych ubrań i stworzyć garderobę dopasowaną do swojej sylwetki, urody oraz stylu życia.</p>
@@ -1484,6 +1493,8 @@
               <li class="svc-step"><div class="svc-step__num" aria-hidden="true">4</div><div class="svc-step__body"><p class="svc-step__title">Tworzenie stylizacji</p><p class="svc-step__text">Poszukamy nowych możliwości łączenia ubrań, które już posiadasz, aby powstały spójne i funkcjonalne zestawy.</p></div></li>
               <li class="svc-step"><div class="svc-step__num" aria-hidden="true">5</div><div class="svc-step__body"><p class="svc-step__title">Lista brakujących elementów garderoby</p><p class="svc-step__text">Określimy, czego brakuje w Twojej szafie, aby uzupełnić ją o potrzebne ubrania i uniknąć przypadkowych zakupów.</p></div></li>
             </ul>
+          </div>
+            </div>
           </div>
         </div>
         <div class="svc-divider" aria-hidden="true"></div>
